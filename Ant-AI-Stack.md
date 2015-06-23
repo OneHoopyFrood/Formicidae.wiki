@@ -59,7 +59,23 @@ The final basic truth which lends philosophical structure to the way the ant AI 
 **Queen Object AI Stack**
 
 If Overworld = True, then (
-While Food <= 50 (
+While Overworld = True, then (
+Dig a Nest state)
+)
+
+else (
+If Z axis position < 20, then (
+Return to chamber state)
+
+else (
+While Food > 50, then (
+Lay one egg
+Wait a random natural number of seconds between 1 and 20)
+
+
+
+
+
    
 
 
