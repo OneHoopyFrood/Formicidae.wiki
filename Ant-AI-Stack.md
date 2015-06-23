@@ -5,6 +5,7 @@ Ants are fundamentally simple animals, but their behaviors are anything but simp
 Like all animals, adult ants respond to stimuli in their environment. The purpose of their central nervous systems is to process the stimuli they receive from their various sensors and translate that reception into appropriate actions. To that end, it is productive to enumerate the types of sensors available to real ants, and their uses, even if we are only going to approximate these sensors within the game.
 
 Ant Sensors:
+
 1. Olfactory cells: Ants have a good sense of smell, allowing them to sense the presence of nearby food and moisture. They are especially attuned to pheromones - chemicals secreted by ants in their own colonies, which have profound effects on the behaviors of ants which smell them. 
 
 2. Antennae: Almost all ant species make use of a pair of limbs growing from their heads. These fine-tuned limbs are used to feel the environment around the ant, especially in front of them, and are used to stridulate (rub and tap) the antennae of other ants, to communicate between the two ants. Commonly this is used to determine friend from foe, request trophallaxis (ants can regurgitate the contents of their crops for other ants to consume), or find a body part to latch onto (if in combat).
