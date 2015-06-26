@@ -54,23 +54,39 @@ There are also two basic environments each of these castes might find themselves
 
 For these reasons, the ant AI stack needs to be divided up into several different modules which control ant objects in the game world differently depending on the type of ant object (caste) and which constantly test for the type of world (overworld or nest) the ant object is operating in. 
 
-The final basic truth which lends philosophical structure to the way the ant AI stack is constructed in Formicidae is that some behaviors take priority over others: while an ant is ALWAYS doing something, there are always stimuli that could cause it to stop doing what it is doing in order to do something else - ideally, something more pertinent to the survival of its colony, but functionally something more pertinent to its own immediate survival. Thus ant AI can be conceptualized as stateful, in that it essentially should consist of an ant which holds one state at a time to be "true," and that state dictates its behaviors. It also means that the ant is capable of changing its state at any time if it senses proper (more "important") stimuli. 
+The final basic truth which lends philosophical structure to the way the ant AI stack is constructed in Formicidae is that some behaviors take priority over others: while an ant is ALWAYS doing something, there are always stimuli that could cause it to stop doing what it is doing in order to do something else - ideally, something more pertinent to the survival of its colony, but functionally something more pertinent to its own immediate survival. Thus ant AI can be conceptualized as stateful, in that it essentially should consist of an ant which holds one state at a time to be "true," and that state dictates its behaviors. It also means that the ant is capable of changing its state at any time if it senses proper (more "important") stimuli.
+
+One of the most important stimuli an ant can experience is the presence of its own colonies pheromones, which are functionally feed-back loop systems for organizing colonial behavior. These chemical trails, while not precisely commensurate with the ant's state, are extremely important to any ant that encounters them, and hold an immense amount of sway the decision-making process of an ant - each is essentially the colony's code for performing a specific behavior in or near the location the pheromone was smelled. Real ant colonies probably have dozens of subtly different pheromones; for the purposes of Formicidae, we will restrict ourselves to just a few well-defined examples:
+
+Forage
+Dig
+Brood
+Nest
+Alarm
 
 **Queen Object AI Stack**
 
-If Overworld = True, then (
-While Overworld = True, then (
-Dig a Nest state)
-)
+if in the Overworld, then dig a nest
+else while Z axis position < 20
+if Nest = true
+then travel toward Nest gradient
+else
+travel down
+while pheromones = Alarm  
+flee from Alarm gradient
+#does the following create a situation where a starved queen (<10 food) is broken?
+while food > 50 
+then lay one egg, then wait a random number of seconds between 1 and 10
+else Forage
+while food < 10
+do nothing
 
-else (
-If Z axis position < 20, then (
-Return to chamber state)
 
-else (
-While Food > 50, then (
-Lay one egg
-Wait a random natural number of seconds between 1 and 20)
+
+
+
+
+   
 
 
 
