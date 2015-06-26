@@ -66,20 +66,20 @@ Alarm
 
 **Queen Object AI Stack**
 
-if in the Overworld, then dig a nest
-else while Z axis position < 20
-if Nest = true
-then travel toward Nest gradient
-else
-travel down
-while pheromones = Alarm  
-flee from Alarm gradient
-#does the following create a situation where a starved queen (<10 food) is broken?
-while food > 50 
-then lay one egg, then wait a random number of seconds between 1 and 10
-else Forage
-while food < 10
-do nothing
+   if in the Overworld, then dig a nest
+   else while Z axis position < 20
+   if Nest = true
+   then travel toward Nest gradient
+   else travel down
+   while pheromones = Alarm  
+   flee from Alarm gradient
+   \#does the following create a situation where a starved queen (<10 food) is broken?
+   while food > 50 
+   then lay one egg, then wait a random number of seconds between 1 and 10
+   else Forage
+   while food < 10
+   do nothing
+
 
 
 
