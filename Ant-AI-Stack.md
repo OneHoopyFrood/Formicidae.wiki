@@ -66,7 +66,7 @@ Alarm
 
 **Queen Object AI Stack**
 
-   if in the Overworld, then dig a nest
+  `if in the Overworld, then dig a nest`
    else while Z axis position < 20
    if Nest = true
    then travel toward Nest gradient
@@ -78,7 +78,7 @@ Alarm
    then lay one egg, then wait a random number of seconds between 1 and 10
    else Forage
    while food < 10
-   do nothing
+   do nothing`
 
 
 
